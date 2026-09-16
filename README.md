@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Odak-Arayüz%20%26%20Animasyon-6366F1?style=for-the-badge" alt="odak" />
+  <img src="https://img.shields.io/badge/Odak-Frontend-6366F1?style=for-the-badge" alt="odak" />
   <img src="https://img.shields.io/badge/Konum-Türkiye-6366F1?style=for-the-badge" alt="konum" />
   <img src="https://komarev.com/ghpvc/?username=florexdev&label=Görüntülenme&color=6366F1&style=for-the-badge" alt="görüntülenme" />
 </p>
