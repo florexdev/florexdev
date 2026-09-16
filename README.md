@@ -25,33 +25,25 @@ Frontend Developer • Bilgisayar Programcılığı Öğrencisi
 ### Frontend
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 </p>
 
 ### Backend
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=supabase" />
+  <img src="https://skillicons.dev/icons?i=supabase" />
 </p>
 
 ### Programlama Dilleri
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=cs,python" />
+  <img src="https://skillicons.dev/icons?i=cs,python" />
 </p>
 
 ### Araçlar
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
----
-
-## 📊 GitHub İstatistikleri
-
-<p align="center">
-<img width="48%" src="https://readme-stats-github.pages.dev/api?username=florexdev&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
 </p>
 
 ---
@@ -59,21 +51,19 @@ Frontend Developer • Bilgisayar Programcılığı Öğrencisi
 ## 📫 Bana Ulaş
 
 <p align="left">
-<a href="https://github.com/florexdev">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/florexdev/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="https://www.instagram.com/untitled.burak">
-<img src="https://skillicons.dev/icons?i=instagram"/>
-</a>
+  <a href="https://github.com/florexdev">
+    <img src="https://skillicons.dev/icons?i=github"/>
+  </a>
+  <a href="https://www.linkedin.com/in/florexdev/">
+    <img src="https://skillicons.dev/icons?i=linkedin"/>
+  </a>
+  <a href="https://www.instagram.com/untitled.burak">
+    <img src="https://skillicons.dev/icons?i=instagram"/>
+  </a>
 </p>
 
 ---
 
 <p align="center">
-<i>"İlk seferde çalışırsa, bir şeyler yanlış demektir."</i>
+  <i>"İlk seferde çalışırsa, bir şeyler yanlış demektir."</i>
 </p>
