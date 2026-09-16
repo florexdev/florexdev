@@ -5,7 +5,14 @@
 <h1 align="center">Merhaba 👋 Ben Burak</h1>
 
 <p align="center">
-Frontend Developer • Bilgisayar Programcılığı Öğrencisi
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=Frontend+Developer;Bilgisayar+Programcılığı+Öğrencisi;Modern+web+uygulamaları+geliştiriyorum" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=florexdev&label=Profil%20Görüntülenme&color=6366F1&style=flat" alt="profil görüntülenme" />
+  <a href="https://github.com/florexdev?tab=followers">
+    <img src="https://img.shields.io/github/followers/florexdev?label=Takipçi&style=flat&color=6366F1" alt="takipçi" />
+  </a>
 </p>
 
 ---
@@ -15,35 +22,52 @@ Frontend Developer • Bilgisayar Programcılığı Öğrencisi
 - 🎓 **Bilecik Şeyh Edebali Üniversitesi** Bilgisayar Programcılığı öğrencisiyim.
 - 💻 Modern web uygulamaları geliştirmeyi seviyorum.
 - 🎨 Arayüz tasarımı, kullanıcı deneyimi ve animasyonlarla ilgileniyorum.
-- 🎮 Şu anda **Bloom** adlı psikolojik bir macera oyunu geliştiriyorum.
 - 🌱 Sürekli yeni teknolojiler öğrenmeye çalışıyorum.
 
 ---
 
 ## 🚀 Teknolojiler
 
-### Frontend
+<table>
+<tr>
+<td valign="top" width="33%">
 
+**Frontend**
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
 </p>
 
-### Backend
+</td>
+<td valign="top" width="33%">
 
+**Backend**
 <p align="left">
   <img src="https://skillicons.dev/icons?i=supabase" />
 </p>
 
-### Programlama Dilleri
+</td>
+<td valign="top" width="33%">
 
+**Diller & Araçlar**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,python" />
+  <img src="https://skillicons.dev/icons?i=cs,python,git,github,vscode,linux" />
 </p>
 
-### Araçlar
+</td>
+</tr>
+</table>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+---
+
+## 📊 GitHub İstatistikleri
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=florexdev&show_icons=true&hide_border=true&title_color=6366F1&icon_color=6366F1" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=florexdev&layout=compact&hide_border=true&title_color=6366F1&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=florexdev&hide_border=true&background=FFFFFF00&ring=6366F1&fire=6366F1&currStreakLabel=6366F1" />
 </p>
 
 ---
