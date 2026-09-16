@@ -62,12 +62,12 @@
 ## 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=florexdev&show_icons=true&hide_border=true&title_color=6366F1&icon_color=6366F1" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=florexdev&layout=compact&hide_border=true&title_color=6366F1&langs_count=8" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=florexdev&show_icons=true&hide_border=true&title_color=6366F1&icon_color=6366F1&cache_seconds=86400" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=florexdev&layout=compact&hide_border=true&title_color=6366F1&langs_count=8&cache_seconds=86400" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=florexdev&hide_border=true&background=FFFFFF00&ring=6366F1&fire=6366F1&currStreakLabel=6366F1" />
+  <img src="https://streak-stats.demolab.com/?user=florexdev&hide_border=true&background=FFFFFF00&ring=6366F1&fire=6366F1&currStreakLabel=6366F1" />
 </p>
 
 ---
