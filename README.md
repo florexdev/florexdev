@@ -77,6 +77,10 @@
 
 ---
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=florexdev&show_icons=true&theme=radical)
+
+---
+
 <p align="center">
   <i>"İlk seferde çalışırsa, bir şeyler yanlış demektir."</i>
 </p>
